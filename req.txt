@@ -1,0 +1,20 @@
+# Core Hugging Face stack (pinned to avoid the huggingface_hub 2.x httpx2 conflict)
+transformers>=5.10.1
+huggingface_hub>=1.30.0,<2.0.0
+accelerate>=1.0.0
+safetensors>=0.4.5
+sentencepiece>=0.2.0
+
+# Video, image, and audio handling (Gemma 4 unified processor requires torchvision)
+torchvision
+av>=13.0.0
+opencv-python>=4.10.0
+pillow>=10.4.0
+librosa>=0.10.2
+
+# Utilities
+torchcodec
+ipywidgets
+numpy>=1.26.0,<3.0.0
+pygame
+ipykernel
