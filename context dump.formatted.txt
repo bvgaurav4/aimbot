@@ -1,0 +1,90 @@
+1. WASD/Arrows to move, Mouse to aim and shoot
+2. Asteroids/enemies are present
+3. need to shoot and evade
+4. Red ships are enemies that shoot
+5. asteroids are obstacles
+6. Red ships form patterns and shoot
+7. need to maintain distance while firing
+8. Red ships fire projectiles
+9. need to move laterally to dodge while firing back
+10. Red ships are forming a diagonal line
+11. moving down-right to maintain distance and clear a firing lane
+12. Red ships move in formations and fire projectiles
+13. asteroids are static obstacles
+14. Red ships fire green projectiles
+15. moving left to evade incoming fire while targeting the cluster on the right
+16. moving down to evade incoming fire while targeting the enemy ship at the top right
+17. moving down and aiming at the closest enemy to clear the path
+18. moving left to evade incoming fire while targeting the central enemy ship
+19. Red ships fire green projectiles in horizontal lines
+20. moving left and aiming at the central cluster to clear a path
+21. moving left to evade the current line of fire while targeting the closest enemy ship
+22. moving left to evade the current line of fire while targeting the central enemy ship
+23. moving down to evade incoming fire while targeting the central enemy ship
+24. moving left to evade incoming fire while targeting the closest enemy ship
+25. moving down to evade incoming fire while targeting the nearest enemy ship
+26. moving down to evade incoming fire while targeting the enemy ship at the top
+27. moving left to evade incoming fire while targeting the closest enemy ship on the left
+28. Game is at the main menu
+29. need to click Play to start
+30. Asteroids are obstacles
+31. need to move and shoot to clear a path
+32. moving left to evade the current line of fire while targeting the central enemy cluster
+33. moving down to evade the current line of fire while targeting the central enemy cluster
+34. moving left to evade incoming fire while targeting the enemy cluster on the right
+35. moving left to evade the incoming stream of fire while targeting the central enemy cluster
+36. moving down to evade the incoming stream of fire while targeting the central enemy cluster
+37. moving down to evade incoming fire while targeting the central enemy cluster
+38. moving left to evade incoming fire while targeting the central enemy cluster
+39. moving down to evade incoming fire while maintaining a central position
+40. moving down and aiming at the enemy cluster on the right to evade and attack
+41. moving left to evade and targeting the central enemy cluster
+42. Red ships are the primary threats
+43. moving down to evade incoming projectiles while targeting the upper-right enemy ship
+44. moving left to evade incoming fire while targeting the enemy formation on the right
+45. moving down to evade incoming fire while targeting the central enemy formation
+46. moving down to evade incoming fire and maintain distance while targeting the central enemy ship
+47. Red ships on the right are firing in a vertical column
+48. moving left to evade while targeting the cluster
+49. moving down to evade incoming fire while targeting the enemy cluster on the right
+50. moving down to evade incoming fire while targeting the closest enemy ship
+51. moving down to evade incoming fire while targeting the enemy formation on the right
+52. Red ships fire green projectiles horizontally
+53. moving left to evade while targeting the central enemy ship
+54. moving down to evade incoming fire while targeting the upper enemy ship
+55. Red ships fire blue/white projectiles
+56. moving down to evade while targeting the central enemy cluster
+57. Red ships fire blue/white and green projectiles
+58. moving left to evade the central cluster while firing back
+59. Red ships fire green and blue projectiles
+60. moving down to evade the cluster of enemies and projectiles while firing back
+61. Red ships are forming a diagonal wall on the right
+62. moving left to create distance and firing into the gap
+63. moving down to evade the diagonal wall and firing back
+64. moving left to evade the diagonal wall and targeting the central cluster
+65. moving down to evade the diagonal wall and targeting the central cluster
+66. Red ships form diagonal lines and fire green projectiles
+67. moving left to evade the line and maintain a firing angle
+68. Red ships on the right are firing blue projectiles
+69. moving down to evade and targeting the right-side cluster
+70. Red ships fire blue projectiles
+71. moving left to evade the cluster and maintain distance while firing
+72. moving down to evade the cluster and target the central enemy ship
+73. moving left to evade the cluster and target the central enemy ship
+74. small white triangular ships are enemies
+75. Red ships are enemies that fire projectiles
+76. moving left to maintain distance and firing at the cluster on the right
+77. moving left to evade and targeting the central cluster
+78. moving down to evade and targeting the central enemy ship
+79. moving left to evade incoming fire and targeting the central enemy cluster
+80. Red ships fire green projectiles in diagonal patterns
+81. moving left to evade the current stream while targeting the central cluster
+82. moving down to evade the current stream while targeting the central cluster
+83. moving left to evade the current stream while targeting the enemy cluster on the right
+84. moving down to evade the current stream while targeting the upper enemy ships
+85. Small white triangular ships are also enemies and fire projectiles
+86. Red ships are firing in a vertical column on the right
+87. moving left to evade while targeting the central cluster
+88. moving down to evade the vertical column of fire while targeting the central enemy ship
+89. Red ships fire blue projectiles in this wave
+90. moving down to evade the central cluster while firing back
